@@ -4,8 +4,20 @@ import { LoginForm } from "@/features/auth";
 
 export default function LoginPage() {
   return (
-    <div className="container mx-auto flex min-h-[calc(100vh-12rem)] items-center justify-center px-4 py-12">
-      <div className="grid w-full max-w-5xl items-center gap-8 lg:grid-cols-2">
+    <div className="container mx-auto flex   min-h-[calc(100vh-12rem)] items-center justify-center px-4 py-12">
+      <div className="grid w-full max-w-5xl items-center gap-8 lg:grid-cols-2">    
+      <div className="flex flex-col items-center">
+          <Link href="/" className="mb-8">
+            <Image
+              src="/images/Logo.svg"
+              alt="Little Lemon"
+              width={200}
+              height={50}
+              priority
+            />
+          </Link>
+          <LoginForm />
+        </div>
         <div className="hidden lg:block">
           <div className="relative aspect-square overflow-hidden rounded-2xl">
             <Image
@@ -25,18 +37,6 @@ export default function LoginPage() {
               </p>
             </div>
           </div>
-        </div>
-        <div className="flex flex-col items-center">
-          <Link href="/" className="mb-8">
-            <Image
-              src="/images/Logo.svg"
-              alt="Little Lemon"
-              width={200}
-              height={50}
-              priority
-            />
-          </Link>
-          <LoginForm />
         </div>
       </div>
     </div>

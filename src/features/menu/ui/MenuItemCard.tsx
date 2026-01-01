@@ -9,9 +9,9 @@ interface MenuItemCardProps {
 
 export function MenuItemCard({ item }: MenuItemCardProps) {
   return (
-    <Card className="group overflow-hidden transition-all hover:shadow-lg">
+    <Card className="group overflow-hidden transition-all hover:shadow-lg pt-0">
       {item.image && (
-        <div className="relative aspect-[16/9] overflow-hidden">
+        <div className="relative aspect-video overflow-hidden">
           <Image
             src={item.image}
             alt={item.name}
@@ -25,12 +25,12 @@ export function MenuItemCard({ item }: MenuItemCardProps) {
           <div className="flex items-center gap-2">
             <h3 className="text-card-title text-foreground">{item.name}</h3>
             {item.isVegetarian && (
-              <span title="Végétarien">
+              <span title="Vegetarian">
                 <Leaf className="h-4 w-4 text-green-500" />
               </span>
             )}
             {item.isSpicy && (
-              <span title="Épicé">
+              <span title="Spicy">
                 <Flame className="h-4 w-4 text-orange-500" />
               </span>
             )}

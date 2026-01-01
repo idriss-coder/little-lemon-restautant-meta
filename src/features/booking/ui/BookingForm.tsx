@@ -265,7 +265,7 @@ export function BookingForm() {
                     onValueChange={field.onChange}
                     disabled={!selectedDate || isLoadingSlots}
                   >
-                    <SelectTrigger>
+                    <SelectTrigger className="w-full">
                       <SelectValue
                         placeholder={
                           isLoadingSlots
@@ -305,7 +305,7 @@ export function BookingForm() {
               control={control}
               render={({ field }) => (
                 <Select value={field.value} onValueChange={field.onChange}>
-                  <SelectTrigger>
+                  <SelectTrigger className="w-full">
                     <SelectValue placeholder="Select event type" />
                   </SelectTrigger>
                   <SelectContent>
